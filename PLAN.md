@@ -1272,6 +1272,11 @@ favorites-first order. Type follows the wardrobe's category order, then subtype.
 Newest is the secondary order except when it is the primary order, where item
 name is used to break ties.
 
+Item link follow-up: the main window now grants the native opener an HTTP(S)
+scope so saved product links can open in the system's default browser. A native
+Windows smoke test confirmed the browser received the full URL with its query
+string and the opener rejected a non-web URL.
+
 ## Automated website parsing
 
 - [x] generic Get from URL photo picker in Add/Edit
