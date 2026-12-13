@@ -1091,6 +1091,8 @@ Release 0.9.0: synchronized application versions and lockfiles, and updated the
 sidebar version assertion. Includes Store metadata, searchable store options with
 default stores, item details, and overview filtering.
 
+Release 0.9.1: saved item links open in the Windows default browser.
+
 ## Verification
 
 Create a test release.
